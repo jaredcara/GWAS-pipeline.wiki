@@ -3,10 +3,10 @@
 **Input:** 
 * PLINK .bed, .bim, .fam format files (examples in /home/wheelerlab2/comp383/plink_test_data/) 
 
-**Output:** 
-1. Quality control plots/reports 
-2. Filtered PLINK .bed, .bim, .fam format files ready for GWAS 
-3. Filtered .vcf files ready for imputation 
+**Output:**  
+1. Quality control plots/reports  
+2. Filtered PLINK .bed, .bim, .fam format files ready for GWAS   
+3. Filtered .vcf files ready for imputation  
 
 **Goal:** 
 * Build a quality control pipeline that prepares genome-wide genotype data for downstream GWAS and other applications 

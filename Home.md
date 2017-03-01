@@ -41,7 +41,7 @@
    * make .vcf.gz files for upload to Michigan Imputation Server 
 
 Week | Alexa | Jared | Andrew | Rishi
------|-----|-----|-----|-----
+--------|--------|--------|--------|--------
 March 6 | Spring Break | Spring Break | Spring Break | Spring Break
 March 13 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
 March 20 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]

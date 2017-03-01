@@ -38,6 +38,10 @@
 * Prepare for imputation  
    * make QC’d .bed, .bim, .fam files  
    * use HRC or 1000G Imputation prep tool 
+      * Checks: strand, alleles, position, Ref/Alt assignments and frequency differences. In addition to the reference file v4 and above require the plink .bim and (from the plink --freq command) .frq files.
+      * Produces: set of plink commands to update or remove SNPs (see below and changes to V4.2.2) based on the checks
+      * Removes: A/T & G/C SNPs if MAF > 0.4, SNPs with differing alleles, SNPs with > 0.2 allele frequency difference (can be removed/changed in V4.2.2) 
+as well as a file (FreqPlot) of cohort allele frequency vs reference panel allele frequency
    * make .vcf.gz files for upload to Michigan Imputation Server 
 
 Week | Alexa | Jared | Andrew | Rishi

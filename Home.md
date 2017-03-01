@@ -1,2 +1,2 @@
-Welcome to the GWAS-pipeline wiki!
+***Welcome to the GWAS-pipeline wiki!***
 

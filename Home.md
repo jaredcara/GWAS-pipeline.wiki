@@ -69,3 +69,12 @@ The fields in a MAP file are:
 *Physical position  
 *Allele 1  
 *Allele 2  
+
+**FAM files**  
+The fields in a FAM file are    
+*Family ID  
+*Sample ID  
+*Paternal ID  
+*Maternal ID  
+*Sex (1=male; 2=female; other=unknown)  
+*Affection (0=unknown; 1=unaffected; 2=affected)  

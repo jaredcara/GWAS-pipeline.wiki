@@ -59,3 +59,12 @@ May 5 | Final Presentations | Final Presentations | Final Presentations | Final 
 genotypes.bed (binary ﬁle - can’t be viewed by a text editor, genotype information)  
 genotypes.fam (plain text, ﬁrst six columns of a .ped ﬁle)  
 genotypes.bim (plain text, extended MAP ﬁle: two extra cols = allele names)  
+
+**BIM files**
+The fields in a MAP file are:
+*Chromosome
+*Marker ID
+*Genetic distance
+*Physical position
+*Allele 1
+*Allele 2

@@ -62,6 +62,7 @@ genotypes.bim (plain text, extended MAP ﬁle: two extra cols = allele names)
 
 **BIM files**
 The fields in a MAP file are:
+
 *Chromosome
 *Marker ID
 *Genetic distance

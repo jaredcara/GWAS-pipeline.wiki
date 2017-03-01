@@ -61,11 +61,11 @@ genotypes.fam (plain text, ﬁrst six columns of a .ped ﬁle)
 genotypes.bim (plain text, extended MAP ﬁle: two extra cols = allele names)  
 
 **BIM files**
-The fields in a MAP file are:
+The fields in a MAP file are:  
 
-*Chromosome
-*Marker ID
-*Genetic distance
-*Physical position
-*Allele 1
-*Allele 2
+*Chromosome  
+*Marker ID  
+*Genetic distance  
+*Physical position  
+*Allele 1  
+*Allele 2  

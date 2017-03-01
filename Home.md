@@ -26,7 +26,7 @@
 * Person call rate: plot histogram & filter 
 * Calculate Hardy-Weinberg statistics & filter SNPs 
 * LD prune for relationship check & heterozygosity calculation 
-* Relationship check: plot IBD stats & filter relateds (See table here for IBD info) 
+* Relationship check: plot IBD stats & filter relateds (See table [here] (https://github.com/WheelerLab/GWAS_QC/blob/master/example_pipelines/QC%20Analysis%20-%20Cox%20Lab%20Projects.pdf) for IBD info) 
 * Heterozygosity check: plot & filter outliers 
 * Principal component analysis (PCA) to determine genetic ancestry  
    * check genome build (NCBI36/hg18 or GRCh37/hg19 or newer?) 

@@ -21,21 +21,21 @@
 * Most steps can be run in PLINK and results plotted with Python modules like matplotlib. We have previously used R in my lab to make plots, I would like you to use Python instead. 
 * Build a Python script with system calls to other tools to run the pipeline. 
 * Consider using a jupyter notebook to make testing plotting functions easier 
-* [Sex check](https://www.cog-genomics.org/plink2/basic_stats#check_sex) 
-* SNP call rate: plot histogram & filter 
-* Person call rate: plot histogram & filter 
-* Calculate Hardy-Weinberg statistics & filter SNPs 
-* LD prune for relationship check & heterozygosity calculation 
-* Relationship check: plot IBD stats & filter relateds (See table [here] (https://github.com/WheelerLab/GWAS_QC/blob/master/example_pipelines/QC%20Analysis%20-%20Cox%20Lab%20Projects.pdf) for IBD info) 
-* Heterozygosity check: plot & filter outliers 
-* Principal component analysis (PCA) to determine genetic ancestry  
+1. [Sex check](https://www.cog-genomics.org/plink2/basic_stats#check_sex) 
+2. SNP call rate: plot histogram & filter 
+3. Person call rate: plot histogram & filter 
+4. Calculate Hardy-Weinberg statistics & filter SNPs 
+5. LD prune for relationship check & heterozygosity calculation 
+6. Relationship check: plot IBD stats & filter relateds (See table [here] (https://github.com/WheelerLab/GWAS_QC/blob/master/example_pipelines/QC%20Analysis%20-%20Cox%20Lab%20Projects.pdf) for IBD info) 
+7. Heterozygosity check: plot & filter outliers 
+8. Principal component analysis (PCA) to determine genetic ancestry  
    * check genome build (NCBI36/hg18 or GRCh37/hg19 or newer?) 
    * automate the merge with HapMap3 genotypes (/home/wheelerlab2/Data/HAPMAP3_hg1*/) 
    * run smartpca to get principal components (see documentation in /home/wheelerlab2/EIG-6.1.4/EIGENSTRAT/README) 
    * plot and choose threshold for filtering people (probably can’t automate) 
    * rerun smartpca with filtered set (no HapMap3) 
-* Plate effects analysis (if data is available) 
-* Prepare for imputation  
+9. Plate effects analysis (if data is available) 
+10. Prepare for imputation  
    * make QC’d .bed, .bim, .fam files  
    * use [HRC or 1000G Imputation prep tool] (http://www.well.ox.ac.uk/~wrayner/tools/#Checking)
       * Checks: strand, alleles, position, Ref/Alt assignments and frequency differences. In addition to the reference file v4 and above require the plink .bim and (from the plink --freq command) .frq files.

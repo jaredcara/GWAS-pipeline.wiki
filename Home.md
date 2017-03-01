@@ -39,3 +39,15 @@
    * make QC’d .bed, .bim, .fam files  
    * use HRC or 1000G Imputation prep tool 
    * make .vcf.gz files for upload to Michigan Imputation Server 
+
+Week | Alexa | Jared | Andrew | Rishi
+-----|-----|-----|-----|-----
+March 6 | Spring Break | Spring Break | Spring Break | Spring Break
+March 13 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+March 20 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+March 27 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+April 3 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+April 10 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+April 17 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+April 24 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+May 5 | Final Presentations | Final Presentations | Final Presentations | Final Presentations

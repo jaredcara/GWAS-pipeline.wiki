@@ -44,12 +44,12 @@
 as well as a file (FreqPlot) of cohort allele frequency vs reference panel allele frequency
    * make .vcf.gz files for upload to Michigan Imputation Server 
 
-**Focus**
-Alexa:
-Jared:
-Andrew:
-Rishi:
-
+**Focus**  
+Alexa:  
+Jared:  
+Andrew:  
+Rishi:  
+  
 Week | Alexa | Jared | Andrew | Rishi
 --------|--------|--------|--------|--------
 March 6 | Spring Break | Spring Break | Spring Break | Spring Break

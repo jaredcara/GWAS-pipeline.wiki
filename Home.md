@@ -4,11 +4,8 @@
 * PLINK .bed, .bim, .fam format files (examples in /home/wheelerlab2/comp383/plink_test_data/)
 
 **Output:**
-
 1. Quality control plots/reports
-
 2. Filtered PLINK .bed, .bim, .fam format files ready for GWAS
-
 3. Filtered .vcf files ready for imputation
 
 **Goal:**

@@ -51,3 +51,7 @@ April 10 (Group Presentation Apr 12) | [Insert Tasks Here] | [Insert Tasks Here]
 April 17 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
 April 24 (Repo Check #4 Apr 26) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
 May 5 | Final Presentations | Final Presentations | Final Presentations | Final Presentations
+
+genotypes.bed (binary ﬁle - can’t be viewed by a text editor, genotype information)  
+genotypes.fam (plain text, ﬁrst six columns of a .ped ﬁle)  
+genotypes.bim (plain text, extended MAP ﬁle: two extra cols = allele names)  

@@ -1,20 +1,20 @@
 ***Welcome to the GWAS-pipeline wiki!***
 
-Input:
+**Input:**
 * PLINK .bed, .bim, .fam format files (examples in /home/wheelerlab2/comp383/plink_test_data/)
-Output:
+**Output:**
 1. Quality control plots/reports
 2. Filtered PLINK .bed, .bim, .fam format files ready for GWAS
 3. Filtered .vcf files ready for imputation
 
-Goal:
+**Goal:**
 * Build a quality control pipeline that prepares genome-wide genotype data for downstream GWAS and other applications
 * Document the process with step-by-step instructions
-Useful Background
+**Useful Background**
 * Read the papers in this GitHub repo: https://github.com/WheelerLab/GWAS_QC/tree/master/review_articles
 * Angela Andaleon’s steps: https://github.com/aandaleon/px_yri_chol 
 * These steps are hardcoded for a particular dataset, we want to generalize and automate (as much as possible)
-Pipeline Outline
+**Pipeline Outline**
 * Most steps can be run in PLINK and results plotted with Python modules like matplotlib. We have previously used R in my lab to make plots, I would like you to use Python instead.
 * Build a Python script with system calls to other tools to run the pipeline.
 * Consider using a jupyter notebook to make testing plotting functions easier

@@ -43,11 +43,11 @@
 Week | Alexa | Jared | Andrew | Rishi
 --------|--------|--------|--------|--------
 March 6 | Spring Break | Spring Break | Spring Break | Spring Break
-March 13 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-March 20 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-March 27 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-April 3 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-April 10 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+March 13 (Initial Group Presentation Mar 15) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+March 20 (Repo Check #2 Mar 22) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+March 27 (Group Presentation Mar 29) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+April 3 (Repo Check #3 Apr 5) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+April 10 (Group Presentation Apr 12) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
 April 17 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-April 24 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+April 24 (Repo Check #4 Apr 26) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
 May 5 | Final Presentations | Final Presentations | Final Presentations | Final Presentations

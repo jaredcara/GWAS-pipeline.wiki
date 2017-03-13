@@ -22,10 +22,10 @@
 * Build a Python script with system calls to other tools to run the pipeline. 
 * Consider using a jupyter notebook to make testing plotting functions easier 
 1. [Sex check](https://www.cog-genomics.org/plink2/basic_stats#check_sex)  
-2.  SNP call rate: plot histogram & filter 
-3. Person call rate: plot histogram & filter 
-4. Calculate Hardy-Weinberg statistics & filter SNPs 
-5. LD prune for relationship check & heterozygosity calculation 
+1. SNP call rate: plot histogram & filter 
+1. Person call rate: plot histogram & filter 
+1. Calculate Hardy-Weinberg statistics & filter SNPs 
+1. LD prune for relationship check & heterozygosity calculation 
 6. Relationship check: plot IBD stats & filter relateds (See table [here] (https://github.com/WheelerLab/GWAS_QC/blob/master/example_pipelines/QC%20Analysis%20-%20Cox%20Lab%20Projects.pdf) for IBD info) 
 7. Heterozygosity check: plot & filter outliers 
 8. Principal component analysis (PCA) to determine genetic ancestry  

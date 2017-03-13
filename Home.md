@@ -50,7 +50,7 @@ Jared:  PLINK
 Andrew:  argparse, file handling  
 Rishi:  plotting  
   
-Week | Alexa | Jared | Andrew | Rishi
+Week | Alexa (plink/PCA) | Jared (plink) | Andrew (wrapper) | Rishi (matplotlib)
 --------|--------|--------|--------|--------
 March 6 | Spring Break | Spring Break | Spring Break | Spring Break
 March 13 (Initial Group Presentation Mar 15) | Continue research on background information, add to Powerpoint | Gather information, add to powerpoint | Create powerpoint, research background information | Add to powerpoint, research

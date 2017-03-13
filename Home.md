@@ -21,8 +21,8 @@
 * Most steps can be run in PLINK and results plotted with Python modules like matplotlib. We have previously used R in my lab to make plots, I would like you to use Python instead. 
 * Build a Python script with system calls to other tools to run the pipeline. 
 * Consider using a jupyter notebook to make testing plotting functions easier 
-1. [Sex check](https://www.cog-genomics.org/plink2/basic_stats#check_sex) 
-2. SNP call rate: plot histogram & filter 
+1. [Sex check](https://www.cog-genomics.org/plink2/basic_stats#check_sex)  
+2.  SNP call rate: plot histogram & filter 
 3. Person call rate: plot histogram & filter 
 4. Calculate Hardy-Weinberg statistics & filter SNPs 
 5. LD prune for relationship check & heterozygosity calculation 

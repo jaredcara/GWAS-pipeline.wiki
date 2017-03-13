@@ -46,9 +46,9 @@ as well as a file (FreqPlot) of cohort allele frequency vs reference panel allel
 
 **Focus**  
 Alexa: PLINK, filtering  
-Jared:  PLINK
-Andrew:  argparse, file handling
-Rishi:  plotting
+Jared:  PLINK  
+Andrew:  argparse, file handling  
+Rishi:  plotting  
   
 Week | Alexa | Jared | Andrew | Rishi
 --------|--------|--------|--------|--------

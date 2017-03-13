@@ -45,10 +45,10 @@ as well as a file (FreqPlot) of cohort allele frequency vs reference panel allel
    * make .vcf.gz files for upload to Michigan Imputation Server 
 
 **Focus**  
-Alexa:  
-Jared:  
-Andrew:  
-Rishi:  
+Alexa: PLINK, filtering  
+Jared:  PLINK
+Andrew:  argparse, file handling
+Rishi:  plotting
   
 Week | Alexa | Jared | Andrew | Rishi
 --------|--------|--------|--------|--------

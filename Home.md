@@ -54,12 +54,11 @@ Week | Alexa (plink/PCA) | Jared (plink) | Andrew (wrapper) | Rishi (matplotlib)
 --------|--------|--------|--------|--------
 March 6 | Spring Break | Spring Break | Spring Break | Spring Break
 March 13 (Initial Group Presentation Mar 15) | Continue research on background information, add to Powerpoint | Gather information, add to powerpoint | Create powerpoint, research background information | Add to powerpoint, research
-March 20 (Repo Check #2 Mar 22) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-March 27 (Group Presentation Mar 29) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-April 3 (Repo Check #3 Apr 5) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-April 10 (Group Presentation Apr 12) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-April 17 | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
-April 24 (Repo Check #4 Apr 26) | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here] | [Insert Tasks Here]
+March 20 (Repo Check #2 Mar 22) | Begin doing research on PCA and implementing code | Begin doing research on PLINK and implementing code | Plan out a way to create a code wrapper by learning the file types and argparse | Begin doing research on how to plot using python
+March 27 (Group Presentation Mar 29) | Have test code ready to present on for one task | Have test code ready to present on for one task | Have test code ready to present on for one task | Have test code ready to present on for one taskApril 3 (Repo Check #3 Apr 5) | Begin testing code with others | Begin testing code with others | Begin testing code with others | Begin testing code with others
+April 10 (Group Presentation Apr 12) | Finish up code | Finish up code | Finish up code | Finish up code
+April 17 | Implement code with others and troubleshoot | Implement code with others and troubleshoot | Implement code with others and troubleshoot | Implement code with others and troubleshoot
+April 24 (Repo Check #4 Apr 26) | Finishing touches and ensure everything works properly | Finishing touches and ensure everything works properly | Finishing touches and ensure everything works properly | Finishing touches and ensure everything works properly
 May 5 | Final Presentations | Final Presentations | Final Presentations | Final Presentations
 
 genotypes.bed (binary ﬁle - can’t be viewed by a text editor, genotype information)  

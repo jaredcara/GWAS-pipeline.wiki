@@ -26,16 +26,16 @@
 1. Person call rate: plot histogram & filter 
 1. Calculate Hardy-Weinberg statistics & filter SNPs 
 1. LD prune for relationship check & heterozygosity calculation 
-6. Relationship check: plot IBD stats & filter relateds (See table [here] (https://github.com/WheelerLab/GWAS_QC/blob/master/example_pipelines/QC%20Analysis%20-%20Cox%20Lab%20Projects.pdf) for IBD info) 
-7. Heterozygosity check: plot & filter outliers 
-8. Principal component analysis (PCA) to determine genetic ancestry  
+1. Relationship check: plot IBD stats & filter relateds (See table [here] (https://github.com/WheelerLab/GWAS_QC/blob/master/example_pipelines/QC%20Analysis%20-%20Cox%20Lab%20Projects.pdf) for IBD info) 
+1. Heterozygosity check: plot & filter outliers 
+1. Principal component analysis (PCA) to determine genetic ancestry  
    * check genome build (NCBI36/hg18 or GRCh37/hg19 or newer?) 
    * automate the merge with HapMap3 genotypes (/home/wheelerlab2/Data/HAPMAP3_hg1*/) 
    * run smartpca to get principal components (see documentation in /home/wheelerlab2/EIG-6.1.4/EIGENSTRAT/README) 
    * plot and choose threshold for filtering people (probably can’t automate) 
    * rerun smartpca with filtered set (no HapMap3) 
-9. Plate effects analysis (if data is available) 
-10. Prepare for imputation  
+1. Plate effects analysis (if data is available) 
+1. Prepare for imputation  
    * make QC’d .bed, .bim, .fam files  
    * use [HRC or 1000G Imputation prep tool] (http://www.well.ox.ac.uk/~wrayner/tools/#Checking)
       * Checks: strand, alleles, position, Ref/Alt assignments and frequency differences. In addition to the reference file v4 and above require the plink .bim and (from the plink --freq command) .frq files.
